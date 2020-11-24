@@ -29,3 +29,6 @@
 ![install 4](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino4.PNG)
 
 
+![install 5](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino5.PNG)
+
+
