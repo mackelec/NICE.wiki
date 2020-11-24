@@ -39,7 +39,7 @@
 
 ![install 6](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino6.PNG)
 
-
+![install 7](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino7.PNG)
 
 
 
