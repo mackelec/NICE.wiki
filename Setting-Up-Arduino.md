@@ -20,3 +20,12 @@
   - run arduino by right clicking on 
 
 ![Arduino launch](https://github.com/mackelec/NICE/blob/main/arduino/images/Arduino_run.PNG)
+
+
+####  Adding STM32 boards info
+
+  -  paste in the following URL https://github.com/stm32duino/BoardManagerFiles/raw/master/STM32/package_stm_index.json
+
+![install 4](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino4.PNG)
+
+
