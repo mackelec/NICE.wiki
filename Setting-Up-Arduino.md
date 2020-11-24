@@ -12,6 +12,7 @@
  3.  Rename the arduino folder to something useful.
  4.  Add a NEW folder under the arduino folder and rename it "portable"
 
-![install 2](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino2.PNG)
 
 ![install 3](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino3.PNG)
+
+####  Now you can run arduino ####
