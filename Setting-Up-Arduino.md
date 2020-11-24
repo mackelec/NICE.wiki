@@ -47,5 +47,10 @@
 
 ![install 7](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino7.PNG)
 
+####  ALL DONE
 
+####  Where to place libraries
 
+  -  Place libraries under the portable - sketchbook
+
+![Library Location](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino_Libraries.PNG)
