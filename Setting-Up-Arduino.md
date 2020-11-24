@@ -4,8 +4,12 @@
 
  -  I prefer portable mode, not just because I prefer the portability but also because I can segregate libraries etc.
  1.  Download the arduino install ZIP file from https://www.arduino.cc/
-     -  Select <Software> <Downloads>
+     -  Select Software then Downloads
 
 ![arduino ZIP install](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino%20download.PNG)
+
+ 2.  Unzip the arduino into somewhere were you'd like to run it from  #### Do Not Run it Yet ####
+ 3.  Rename the arduino folder to something useful.
+ 4.  Add a NEW folder under the arduino folder and rename it "portable"
 
 
