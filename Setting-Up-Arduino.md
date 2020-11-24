@@ -51,6 +51,8 @@
 
 ####  Where to place libraries
 
-  -  Place libraries under the portable - sketchbook
+  -  Place libraries under the portable - sketchbook - Libraries
+  -  Source can go where ever you want.
+  -  You need to create a shortcut to the Arduino.exe
 
 ![Library Location](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino_Libraries.PNG)
