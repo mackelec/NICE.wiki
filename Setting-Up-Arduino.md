@@ -22,7 +22,7 @@
 ![Arduino launch](https://github.com/mackelec/NICE/blob/main/arduino/images/Arduino_run.PNG)
 
 
-####  Adding STM32 info URL
+####  Adding STM32 info Manager URL
 
   -  Navigate to Files - Preferences.
   -  paste in the following URL https://github.com/stm32duino/BoardManagerFiles/raw/master/STM32/package_stm_index.json
@@ -34,10 +34,16 @@
 
 
 
-#### Installing the STM32 boards
+#### Installing the STM32 boards ####
+
+  -  Navigate to Tools, Board, Board Manager
 
 
 ![install 6](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino6.PNG)
+
+  -  Scroll down and find STM32
+  -  Install it.
+    - It will download all the required files and could take a little while.
 
 ![install 7](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino7.PNG)
 
