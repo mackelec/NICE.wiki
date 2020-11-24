@@ -16,3 +16,7 @@
 ![install 3](https://github.com/mackelec/NICE/blob/main/arduino/images/arduino3.PNG)
 
 ####  Now you can run arduino ####
+
+  - run arduino by right clicking on 
+
+![Arduino launch](https://github.com/mackelec/NICE/blob/main/arduino/images/Arduino_run.PNG)
